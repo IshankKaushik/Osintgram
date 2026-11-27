@@ -30,6 +30,6 @@ USER osintgram
 # port you publish is reachable, and docker-compose.yml publishes it on
 # 127.0.0.1 only. The app has no authentication - if you change that mapping to
 # expose it on a network, put an authenticated reverse proxy in front of it.
-EXPOSE 8000
+EXPOSE 8080
 ENV OLLAMA_HOST=http://host.docker.internal:11434
-ENTRYPOINT ["uvicorn", "src.web.app:app", "--host", "0.0.0.0", "--port", "8000"]
+ENTRYPOINT ["uvicorn", "src.web.app:app", "--host", "0.0.0.0", "--port", "8080"]
